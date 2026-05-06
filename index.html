@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AB Amagerbo Altanprojekt 2026</title>
+  <meta name="description" content="Vi har flertal for altaner i AB Amagerbo. Tilkendegiv din interesse og læs alt om projektet, økonomien og hvad det betyder for dig." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">AB Amagerbo</span>
+    <div class="nav-links">
+      <a href="#processen">Processen</a>
+      <a href="#oekonomi">Økonomi</a>
+      <a href="#altantyper">Altantyper</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfcWuLgVZ5aYL3aihQ38EVJhEx2l7-Rz1upL3UgQfJXM-vhhg/viewform" class="nav-cta" target="_blank" rel="noopener">Tilkendegiv interesse →</a>
+    </div>
+    <button class="nav-hamburger" aria-label="Menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="#processen" onclick="toggleMenu()">Processen</a>
+    <a href="#oekonomi" onclick="toggleMenu()">Økonomi</a>
+    <a href="#altantyper" onclick="toggleMenu()">Altantyper</a>
+    <a href="#faq" onclick="toggleMenu()">FAQ</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfcWuLgVZ5aYL3aihQ38EVJhEx2l7-Rz1upL3UgQfJXM-vhhg/viewform" class="nav-cta-mobile" target="_blank" rel="noopener">Udfyld spørgeskemaet →</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="badge">Generalforsamling april 2026 · Flertal opnået</div>
+      <h1>Har du drømt om en altan?</h1>
+      <p>Din mening er utrolig vigtig. Vi har flertal for at gå videre – nu indhenter vi interessetilkendegivelser fra alle beboere, så vi kan lave de endelige beregninger.</p>
+      <div class="hero-actions">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfcWuLgVZ5aYL3aihQ38EVJhEx2l7-Rz1upL3UgQfJXM-vhhg/viewform" class="btn-primary" target="_blank" rel="noopener">
+          Udfyld spørgeskemaet
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <p class="hero-disclaimer">Ikke bindende · Det bindende sker på ekstraordinær generalforsamling</p>
+    </div>
+    <div class="hero-image">
+      <img src="images/gade.png" alt="Visualisering af altaner på AB Amagerbo" />
+      <div class="hero-image-fade"></div>
+    </div>
+  </section>
+
+  <!-- PROCESS + BENEFITS -->
+  <section class="process-benefits" id="processen">
+    <div class="container two-col">
+
+      <!-- Tidslinje -->
+      <div class="process">
+        <p class="section-label">Processen</p>
+        <h2>Hvor er vi nu?</h2>
+        <div class="timeline">
+          <div class="timeline-step done">
+            <div class="step-indicator">
+              <div class="step-dot done">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-content">
+              <p class="step-title">Informationsmøde</p>
+              <p class="step-date">Februar 2026</p>
+            </div>
+          </div>
+          <div class="timeline-step done">
+            <div class="step-indicator">
+              <div class="step-dot done">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="step-line faded"></div>
+            </div>
+            <div class="step-content">
+              <p class="step-title">Generalforsamling – flertal opnået</p>
+              <p class="step-date">21. april 2026</p>
+            </div>
+          </div>
+          <div class="timeline-step current">
+            <div class="step-indicator">
+              <div class="step-dot current">
+                <div class="step-dot-inner"></div>
+              </div>
+              <div class="step-line light"></div>
+            </div>
+            <div class="step-content">
+              <div class="step-title-row">
+                <p class="step-title orange">Spørgeskema – du er her</p>
+                <span class="now-badge">NU</span>
+              </div>
+              <p class="step-date">Ikke bindende – hjælper altangruppen med beregninger</p>
+            </div>
+          </div>
+          <div class="timeline-step future">
+            <div class="step-indicator">
+              <div class="step-dot future">4</div>
+            </div>
+            <div class="step-content">
+              <p class="step-title muted">Ekstraordinær GF – bindende afstemning</p>
+              <p class="step-date muted">Dato fastsættes</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fordele -->
+      <div class="benefits">
+        <p class="section-label">Hvorfor altaner?</p>
+        <h2>En forbedring for hele foreningen</h2>
+        <div class="benefit-cards">
+          <div class="benefit-card">
+            <div class="benefit-icon orange-bg">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#E07B39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 22V12h6v10" stroke="#E07B39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="benefit-title">Livsglæde</p>
+              <p class="benefit-text">Frisk luft, plads til børn og mulighed for at bo i din lejlighed i mange år endnu.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon blue-bg">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="#1B3A4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="benefit-title">Alle vinder</p>
+              <p class="benefit-text">Ejendommens andelsværdi stiger for alle beboere – uanset om du selv har altan.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon blue-bg">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#1B3A4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="benefit-title">Trygt og sikkert</p>
+              <p class="benefit-text">Bankgaranti, forsikring og ingeniørberegninger. Intet sker, hvis facaden ikke kan bære.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ØKONOMI -->
+  <section class="economy dark-section" id="oekonomi">
+    <div class="container">
+
+      <div class="economy-header">
+        <div>
+          <p class="section-label orange">Foreningens økonomi</p>
+          <h2 class="white">Altaner betaler sig selv</h2>
+          <p class="economy-sub">Hver krone vi investerer i altaner tilføjer en tilsvarende krone til ejendommens værdi. Friværdien i foreningen forbliver uændret – det er det unikke ved altaner.</p>
+        </div>
+      </div>
+
+      <!-- Before / After bars -->
+      <div class="barchart-section">
+        <div class="barchart-legend">
+          <div class="legend-item">
+            <div class="legend-dot frivaerdi"></div>
+            <span>Friværdi<br/><small>(ejendom minus gæld)</small></span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot gæld"></div>
+            <span>Pantegæld</span>
+          </div>
+        </div>
+
+        <div class="barchart-bars">
+          <!-- I dag -->
+          <div class="bar-column">
+            <div class="bar-header">
+              <span class="bar-header-label">Samlet ejendomsværdi</span>
+              <span class="bar-header-value">387 mio. kr</span>
+            </div>
+            <div class="bar-wrap" style="height: 290px;">
+              <div class="bar-frivaerdi" style="flex: 334;">
+                <span class="bar-inner-label">Friværdi</span>
+                <span class="bar-inner-value">334 mio.</span>
+              </div>
+              <div class="bar-gaeld" style="flex: 53;">
+                <span>Gæld: 53 mio.</span>
+              </div>
+            </div>
+            <p class="bar-label">I dag</p>
+          </div>
+
+          <div class="bar-arrow">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none"><path d="M10 24h28M28 14l10 10-10 10" stroke="rgba(255,255,255,0.3)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <!-- Med altaner -->
+          <div class="bar-column">
+            <div class="bar-header">
+              <span class="bar-header-label">Samlet ejendomsværdi</span>
+              <div class="bar-header-right">
+                <span class="delta-badge">+12,3 mio.</span>
+                <span class="bar-header-value">399 mio. kr</span>
+              </div>
+            </div>
+            <div class="bar-wrap highlighted" style="height: 300px;">
+              <div class="bar-frivaerdi" style="flex: 334;">
+                <span class="bar-inner-label">Friværdi</span>
+                <span class="bar-inner-value">334 mio.</span>
+                <span class="unchanged-badge">= uændret ✓</span>
+              </div>
+              <div class="bar-gaeld" style="flex: 65;">
+                <span>Gæld: 65 mio.</span>
+                <span class="delta-small">+12,3</span>
+              </div>
+            </div>
+            <p class="bar-label">Med altaner</p>
+          </div>
+
+          <div class="barchart-spacer"></div>
+        </div>
+      </div>
+
+      <!-- Key insight -->
+      <div class="insight-box">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="insight-icon"><circle cx="12" cy="12" r="10" stroke="#E07B39" stroke-width="2"/><path d="M12 8v4M12 16h.01" stroke="#E07B39" stroke-width="2" stroke-linecap="round"/></svg>
+        <div>
+          <p class="insight-title">Gælden stiger, men ejendomsværdien stiger tilsvarende</p>
+          <p class="insight-text">Det er præcis som hvis du køber en dyrere lejlighed ved at optage et større lån – du ejer mere, men du skylder også mere. Din reelle formue er den samme. Altaner er en investering, ikke en udgift.</p>
+        </div>
+      </div>
+
+      <!-- Comparison -->
+      <div class="comparison">
+        <p class="section-label orange">Hvad gør forskellen?</p>
+        <h3 class="white">Ikke alle projekter er ens</h3>
+        <div class="comparison-cards">
+
+          <div class="comparison-card active">
+            <div class="comparison-card-header">
+              <div class="comparison-icon orange-bg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#E07B39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <p class="comparison-title">Altaner – 12,3 mio. kr</p>
+            </div>
+            <div class="comparison-rows">
+              <div class="comparison-row">
+                <span>Gæld stiger med</span>
+                <span class="orange bold">+12,3 mio.</span>
+              </div>
+              <div class="comparison-row">
+                <span>Ejendomsværdi stiger med</span>
+                <span class="green bold">+12,3 mio.</span>
+              </div>
+              <div class="comparison-divider"></div>
+              <div class="comparison-row result">
+                <span>Friværdi ændrer sig</span>
+                <span class="white bold large">± 0 kr</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="comparison-card muted">
+            <div class="comparison-card-header">
+              <div class="comparison-icon muted-bg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 17l4-8 4 5 3-3 4 6" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <p class="comparison-title muted">Maling af ejendommen – 12,3 mio. kr</p>
+            </div>
+            <div class="comparison-rows">
+              <div class="comparison-row">
+                <span class="muted">Gæld stiger med</span>
+                <span class="orange bold">+12,3 mio.</span>
+              </div>
+              <div class="comparison-row">
+                <span class="muted">Ejendomsværdi stiger med</span>
+                <span class="very-muted bold">0 kr</span>
+              </div>
+              <div class="comparison-divider muted"></div>
+              <div class="comparison-row result">
+                <span class="muted">Friværdi ændrer sig</span>
+                <span class="red bold large">−12,3 mio.</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <p class="source-note">Kilde: Ejendommens dagsværdi og pantegæld er fra AB Amagerbos årsrapport 2025. Altanprojektets samlede pris inkl. moms er fra MinAltans tilbud af april 2026. Beregningen forudsætter 1:1 værdistigning ved opsætning af altaner, hvilket er den generelt anerkendte vurdering for certificerede altanprojekter i Danmark.</p>
+      </div>
+
+      <!-- Payment stages -->
+      <div class="payment-stages">
+        <p class="payment-title">Foreningens betalingsplan til MinAltan – 4 etaper</p>
+        <div class="stages-bar">
+          <div class="stage" style="flex: 5;">
+            <div class="stage-fill full"></div>
+            <p class="stage-pct">50%</p>
+            <p class="stage-desc">Efter byggetilladelse er godkendt</p>
+            <p class="stage-amount">6,1 mio. kr</p>
+          </div>
+          <div class="stage" style="flex: 1;">
+            <div class="stage-fill medium"></div>
+            <p class="stage-pct">10%</p>
+            <p class="stage-desc">Byggeplads åbner</p>
+            <p class="stage-amount">1,2 mio. kr</p>
+          </div>
+          <div class="stage" style="flex: 2.5;">
+            <div class="stage-fill light"></div>
+            <p class="stage-pct">25%</p>
+            <p class="stage-desc">Materialer leveret</p>
+            <p class="stage-amount">3,1 mio. kr</p>
+          </div>
+          <div class="stage" style="flex: 1.5;">
+            <div class="stage-fill very-light"></div>
+            <p class="stage-pct">~15%</p>
+            <p class="stage-desc">Altaner installeret</p>
+            <p class="stage-amount">2,8 mio. kr</p>
+          </div>
+        </div>
+        <p class="payment-note">Ingen store engangsbetalinger · Ingen risiko for at miste hele beløbet</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="faq-header">
+        <div>
+          <p class="section-label">Svar på jeres spørgsmål</p>
+          <h2>De hyppigste bekymringer</h2>
+        </div>
+        <p class="faq-sub">Har du et spørgsmål vi ikke har besvaret? Skriv til altangruppen – vi svarer alle.</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-col">
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Kan man få altan ud mod gaden?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#E07B39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-a">
+              <p>Ja! Gadeside-altaner er mulige. De placeres i lodrette ranker for symmetri – fx alle i nr. 19 i samme linje. Det giver en flot, ensartet facade og er et krav for tilladelse.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Er der servitutter der blokerer?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#E07B39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-a">
+              <p>Vi har gennemgået servitutterne grundigt. Der er intet i dem, som forhindrer altaner på ejendommen.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Hvad hvis facaden ikke kan bære?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#E07B39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-a">
+              <p>MinAltan laver professionelle ingeniørberegninger og facadetest inden opstart. Kan facaden ikke bære, sættes altanerne ikke op. Ingen er interesseret i en dårlig løsning.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-col">
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Hvad hvis vi ikke får byggetilladelse?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#E07B39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-a">
+              <p>Ingen tab. Første store rate (50%) betales af foreningen til MinAltan kun efter byggetilladelse er godkendt. Nægtes tilladelsen, betales kun for designfasen.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Er spørgeskemaet bindende?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#E07B39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-a">
+              <p>Nej. Spørgeskemaet er ikke bindende – det hjælper altangruppen med de endelige beregninger. Det bindende sker på en ekstraordinær generalforsamling, som du stemmer til.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Hvad betaler jeg, hvis jeg ikke vil have altan?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#E07B39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq-a">
+              <p>Intet til selve altanen. Men du vil stadig nyde godt af den værdistigning ejendommen får – det er andelstanken og det er fedt.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALTANTYPER -->
+  <section class="altantyper-section" id="altantyper">
+    <div class="container">
+      <p class="section-label">Altantyper</p>
+      <h2>Hvilken type passer til din lejlighed?</h2>
+      <p class="altantyper-sub">Der er altaner til alle lejlighedstyper – mod gård, mod gade og franske altaner. Glommensgade mod gaden for sol, Østerdalsgade mod gården – alle kan få en altan de er glade for.</p>
+
+      <div class="altantyper-images">
+        <div class="altantype-img-wrap">
+          <img src="images/gaard.png" alt="Gårdaltan eksempel" />
+          <div class="altantype-overlay">
+            <p class="altantype-name">Gårdaltan</p>
+            <p class="altantype-desc">Ingen krav til symmetri · Østerdalsgade</p>
+          </div>
+        </div>
+        <div class="altantype-img-wrap">
+          <img src="images/gade.png" alt="Gadealtan eksempel" />
+          <div class="altantype-overlay">
+            <p class="altantype-name">Gadealtan</p>
+            <p class="altantype-desc">Lodrette ranker for symmetri · Glommensgade</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cost-chart-wrap">
+        <p class="cost-chart-title">Estimeret månedlig ydelse pr. altantype</p>
+        <div class="cost-chart">
+          <div class="cost-bar-group">
+            <span class="cost-value" style="color:#1B3A4B;">~800 kr</span>
+            <div class="cost-bar-container">
+              <div class="cost-bar" style="height:100%; background:#1B3A4B;"></div>
+            </div>
+            <p class="cost-type">Type A</p>
+            <p class="cost-desc">Stor gårdaltan · 150×500 cm</p>
+          </div>
+          <div class="cost-bar-group">
+            <span class="cost-value" style="color:#1B3A4B;">~600 kr</span>
+            <div class="cost-bar-container">
+              <div class="cost-bar" style="height:75%; background:#1B3A4B; opacity:0.75;"></div>
+            </div>
+            <p class="cost-type">Type B</p>
+            <p class="cost-desc">Mellem gårdaltan · 150×300 cm</p>
+          </div>
+          <div class="cost-bar-group">
+            <span class="cost-value" style="color:#E07B39;">~450 kr</span>
+            <div class="cost-bar-container">
+              <div class="cost-bar" style="height:56%; background:#E07B39;"></div>
+            </div>
+            <p class="cost-type">Type C/D</p>
+            <p class="cost-desc">Gadealtan · etage 1–3</p>
+          </div>
+          <div class="cost-bar-group">
+            <span class="cost-value" style="color:#AAA;">Varierer</span>
+            <div class="cost-bar-container">
+              <div class="cost-bar" style="height:30%; background:#DEDEDE;"></div>
+            </div>
+            <p class="cost-type">Fransk altan</p>
+            <p class="cost-desc">Alle lejlighedstyper inkl. 1-rums</p>
+          </div>
+        </div>
+        <div class="cost-chart-line"></div>
+        <p class="cost-note">Estimater baseret på tilbud april 2026. Endelige priser fastsættes efter spørgeskema og ekstraordinær generalforsamling.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="container final-cta-inner">
+      <div class="final-cta-text">
+        <h2>Har du drømt om en altan?<br/><span>Din mening betyder alt.</span></h2>
+        <p>Spørgeskemaet er ikke bindende – men det giver altangruppen det datagrundlag, vi skal bruge for at gå videre. Tager 2 minutter.</p>
+      </div>
+      <div class="final-cta-actions">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfcWuLgVZ5aYL3aihQ38EVJhEx2l7-Rz1upL3UgQfJXM-vhhg/viewform" class="btn-white" target="_blank" rel="noopener">Udfyld spørgeskemaet →</a>
+        <p class="final-cta-note">Spørgsmål? Skriv til altangruppen på e-mail</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer-name">AB Amagerbo Altanprojekt 2026</p>
+    <p class="footer-address">Dalføret · Glommensgade · Østerdalsgade · Peter Lykkes Vej · 2300 København S</p>
+    <p class="footer-credit">Lavet af altangruppen</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
